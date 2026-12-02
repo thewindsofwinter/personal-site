@@ -1,0 +1,55 @@
+A Leapfrog Hypothesis on Technological Optimism
+~ 11-29-26 v0
+
+> It must be allowed that this ardent and entire devotion to business gives the nation a 
+> strange aspect in the eyes of a European: And this explains the fact that the Americans 
+> have found so little favour with most foreigners who have visited their country. But, 
+> in return, they are sure of the gratitude of that innumerable posterity for whom they 
+> are preparing with such energy and sagacity an abode of plenty, a land of promise.
+> ~Michel Chevalier, *Society, Manners and Politics in the United States* [^1]
+
+Fragment: the difference between disruptive and incremental innovation is hard to describe, but I will 
+try in a series of dichotomies. It's the difference between sticking on one S-curve (in terms of some 
+optimization metric) and jumping to a new, more-optimal S-curve. It's the difference between pessimistic
+(e.g. squeeze more efficiency out of proven tech) and optimistic (build new tech) views of the future. 
+
+The goal of the technological optimist is not to design for incremental improvements on technology that 
+already exists, but understand how the technology that exists will usher in new markets and new means of 
+production which currently have no demand due to the requisite development not being fulfilled. For example,
+in the 16th century, a savvy monarch might invest in exploratory fleets rather than existing trade routes 
+over land. In the 18th century, merchants might focus on "putting out" and connecting textiles to new markets 
+rather than the non-scalable craft guilds. In the 20th century, Toyota made the farsighted decision to move 
+from automated looms to automotive (heavy industrial) manufacturing, and similarly the Chinese town of 
+Yonglian shut down highly profitable light industry to invest in steel rebar production.
+
+The situation is more complicated for developing new technology due to the potential for the forecasted 
+market to not materialize or not be defensible (see: railway buildout in the 1850s, fiber optic buildout 
+in the 1990s) or prone to bubbles (see: dot-com, crypto). Nevertheless, there is no choice for the innovator
+but to work on disruptive technology that leapfrogs better-resourced, deeper-pocketed incumbents. No other 
+pathway is likely to succeed, and similarly no other pathway creates the same value for society. The challenge
+for us young engineers is thoughtfully leapfrogging: entering a defensible market that others do not yet see
+but which follows naturally from evolving demand. To study this demand we must understand the forces that
+shift compared to the last series of disruptive technologies, which have now become commonplace.
+
+I end this passage with a *value* judgement that this is good. I think the fragility and scarcity in today's 
+world only appears acceptable because this is the way thing are: works like "The Limits to Growth" 
+(https://en.wikipedia.org/wiki/The_Limits_to_Growth) arguing for the common mass to want less and conserve, 
+thus ossifying us into a local suboptimum, are fundamentally bad. In all the universe, we have still not 
+found any world or any culture possessing the vitality and promise of our home: it falls to us, just like 
+our frontier forefathers, to ensure the fruits of prosperity are enjoyed by all our descendants.
+
+What do I want? I want American values to survive with us for a thousand generations, but I do not want 
+my grandchildren to live the same way I do today, the same way that my forebears would not want me to live 
+the life of a peasant farmer in China, the same way the frontiersman imagines his children reaping the 
+prosperity of a wilderness shaped for them, that John Adams studied politics and war so his grandchildren 
+could study sculpture and art. [^2] 
+
+I am suffused with a quiet anger at the human condition: there is so much that is not right with this world. 
+Those who say our current mode of development is "safe" cannot speak for those people that our system fails.
+It us up to us young people to retain the values and ideals that define our way of life while disruptively 
+improving the systems that, until now, have prevented our civilization from breaking the chains of scarcity.
+It is up to us to present a future more appealing than today, because today's world is insufficient.
+
+[^1] See https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2135/Chevalier_1448_EBk_v6.0.pdf,
+there was a specific example of futurism I recall reading, but couldn't find it so had to find a substitute.
+[^2] https://www.goodreads.com/quotes/42294-the-science-of-government-it-is-my-duty-to-study
