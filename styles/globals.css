@@ -98,6 +98,10 @@ a:hover {
   display: flow-root;
 }
 
+.shard-quote p em {
+  font-style: normal;
+}
+
 .shard-byline {
   float: right;
   width: 60%;

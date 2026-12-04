@@ -1,12 +1,12 @@
-A Leapfrog Hypothesis on Technological Optimism
-~ 11-29-26 v0
+Characteristics of Disruption
+~ 12-02-26 v1
 
 > It must be allowed that this ardent and entire devotion to business gives the nation a 
 > strange aspect in the eyes of a European: And this explains the fact that the Americans 
 > have found so little favour with most foreigners who have visited their country. But, 
 > in return, they are sure of the gratitude of that innumerable posterity for whom they 
 > are preparing with such energy and sagacity an abode of plenty, a land of promise.
-> ~Michel Chevalier, *Society, Manners and Politics in the United States* [^1]
+>- Michel Chevalier, *Society, Manners and Politics in the United States* [^1]
 
 Fragment: the difference between disruptive and incremental innovation is hard to describe, but I will 
 try in a series of dichotomies. It's the difference between sticking on one S-curve (in terms of some 
@@ -32,8 +32,8 @@ but which follows naturally from evolving demand. To study this demand we must u
 shift compared to the last series of disruptive technologies, which have now become commonplace.
 
 I end this passage with a *value* judgement that this is good. I think the fragility and scarcity in today's 
-world only appears acceptable because this is the way thing are: works like "The Limits to Growth" 
-(https://en.wikipedia.org/wiki/The_Limits_to_Growth) arguing for the common mass to want less and conserve, 
+world only appears acceptable because this is the way thing are: works like "The Limits to Growth" [^2]
+arguing for the common mass to want less and conserve, 
 thus ossifying us into a local suboptimum, are fundamentally bad. In all the universe, we have still not 
 found any world or any culture possessing the vitality and promise of our home: it falls to us, just like 
 our frontier forefathers, to ensure the fruits of prosperity are enjoyed by all our descendants.
@@ -42,7 +42,7 @@ What do I want? I want American values to survive with us for a thousand generat
 my grandchildren to live the same way I do today, the same way that my forebears would not want me to live 
 the life of a peasant farmer in China, the same way the frontiersman imagines his children reaping the 
 prosperity of a wilderness shaped for them, that John Adams studied politics and war so his grandchildren 
-could study sculpture and art. [^2] 
+could study sculpture and art. [^3] 
 
 I am suffused with a quiet anger at the human condition: there is so much that is not right with this world. 
 Those who say our current mode of development is "safe" cannot speak for those people that our system fails.
@@ -50,6 +50,6 @@ It us up to us young people to retain the values and ideals that define our way 
 improving the systems that, until now, have prevented our civilization from breaking the chains of scarcity.
 It is up to us to present a future more appealing than today, because today's world is insufficient.
 
-[^1] See https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2135/Chevalier_1448_EBk_v6.0.pdf,
-there was a specific example of futurism I recall reading, but couldn't find it so had to find a substitute.
-[^2] https://www.goodreads.com/quotes/42294-the-science-of-government-it-is-my-duty-to-study
+[^1] See https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2135/Chevalier_1448_EBk_v6.0.pdf, there was a specific example of futurism I recall reading, but couldn't find it so had to find a substitute.
+[^2] https://en.wikipedia.org/wiki/The_Limits_to_Growth
+[^3] https://www.goodreads.com/quotes/42294-the-science-of-government-it-is-my-duty-to-study
